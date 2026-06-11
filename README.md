@@ -1,2 +1,2 @@
 # Project-Refactoring-Life-01
-Il mio cambiamento di formazione è iniziato, lentamente ma con decisione, un anno e mezzo fa. ORA parto con un Refactoring professionale: un sistema in C che segna la transizione dagli studi umanistici all'ingegneria del software.
+My educational refactoring began, slowly but resolutely, a year and a half ago. Today, I am launching a professional 'Code Refactoring' of my career: a breakthrough project that marks my official transition from the Humanities to Software Engineering.
